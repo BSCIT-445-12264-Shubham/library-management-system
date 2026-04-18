@@ -1,0 +1,16 @@
+# ============================================================
+# admin/.htaccess — Extra protection for admin folder
+# ============================================================
+
+Options -Indexes
+
+# Block direct PHP include access
+<FilesMatch "^(config|header|footer)\.php$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Prevent access to bookimg directory listing
+<IfModule mod_autoindex.c>
+    Options -Indexes
+</IfModule>
