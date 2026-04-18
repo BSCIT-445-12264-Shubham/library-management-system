@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Library Management System
 ## Online Library Management System
 ## Complete Setup Instructions
@@ -247,3 +248,6 @@ On Windows: right-click → Properties → Security → Full control for web ser
 | `tbl_fine_config`        | Fine per day + lending days      |
 | `tbl_notifications`      | User notifications               |
 | `tbl_audit_log`          | Admin activity audit trail       |
+=======
+# library-management-system
+>>>>>>> 365b957df0058a11e74c9fb6ad8406bf0ddbc992
